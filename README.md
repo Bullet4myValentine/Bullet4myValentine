@@ -1,3 +1,9 @@
-<img width="615" height="253" alt="sighs" src="https://github.com/user-attachments/assets/5d372c3e-79c8-41d4-9f03-1838771c596e" /><source media="(prefers-color-scheme: dark)" srcset="logo-light-text.png">
+<p align="center">
+⏔⏔⏔⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔⏔⏔⏔
 
 
+<p align="center">
+<img width="99" height="56" alt="gummy_sharks_by_bunsona-d9wuhub" src="https://github.com/user-attachments/assets/aaf8a377-8d94-47eb-b372-b0359a73ec89" />
+
+<p align="center">
+  
